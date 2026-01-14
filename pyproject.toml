@@ -1,0 +1,17 @@
+[tool.poetry]
+name = "vistools"
+version = "0.1.0"
+description = ""
+authors = ["Jose Alonso Solis-Lemus <jsolislemus@cemrg-mbp.home>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.9"
+simpleitk = "^2.3.1"
+matplotlib = "^3.8.3"
+pyqt5 = "^5.15.10"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
